@@ -1,0 +1,14 @@
+artifact_uri: /Users/P2728859/Desktop/copilot/docIdentify/runs/mlflow/768976823440546688/8f1a283f74a64e7b9f2ba385ea678ee9/artifacts
+end_time: 1754855356303
+entry_point_name: ''
+experiment_id: '768976823440546688'
+lifecycle_stage: active
+run_id: 8f1a283f74a64e7b9f2ba385ea678ee9
+run_name: train7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754714538937
+status: 3
+tags: []
+user_id: P2728859

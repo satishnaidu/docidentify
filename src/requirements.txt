@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+torch
+numpy
+fastapi
+uvicorn
+pytest
+httpx
+scikit-learn
+mlflow
